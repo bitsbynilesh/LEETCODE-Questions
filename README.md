@@ -14,10 +14,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Total_Solved-66-FF9F43?style=for-the-badge&labelColor=FF9F43" alt="Total Solved" />
-  <img src="https://img.shields.io/badge/Easy-35-3FB950?style=for-the-badge&labelColor=3FB950" alt="Easy Solved" />
-  <img src="https://img.shields.io/badge/Medium-30-D29922?style=for-the-badge&labelColor=D29922" alt="Medium Solved" />
-  <img src="https://img.shields.io/badge/Hard-1-F85149?style=for-the-badge&labelColor=F85149" alt="Hard Solved" />
+  <img src="https://img.shields.io/badge/Total_Solved-71-FF9F43?style=for-the-badge&labelColor=FF9F43" alt="Total Solved" />
+  <img src="https://img.shields.io/badge/Easy-36-3FB950?style=for-the-badge&labelColor=3FB950" alt="Easy Solved" />
+  <img src="https://img.shields.io/badge/Medium-33-D29922?style=for-the-badge&labelColor=D29922" alt="Medium Solved" />
+  <img src="https://img.shields.io/badge/Hard-2-F85149?style=for-the-badge&labelColor=F85149" alt="Hard Solved" />
   <img src="https://img.shields.io/badge/Topics-16-FFC078?style=for-the-badge&labelColor=FFC078" alt="Topics Count" />
 </p>
 
@@ -81,10 +81,10 @@ All statistics are derived directly from verified solution files in this reposit
 
 | Metric | Count | Ratio | Indicator |
 |---|:---:|:---:|---|
-| **Total Unique Solved** | **66** | 100% | ![#FF9F43](https://img.shields.io/badge/-All%20Problems-FF9F43?style=flat-square) |
-| 🟢 **Easy** | **35** | 53.0% | ![#3FB950](https://img.shields.io/badge/-Easy-3FB950?style=flat-square) |
-| 🟡 **Medium** | **30** | 45.5% | ![#D29922](https://img.shields.io/badge/-Medium-D29922?style=flat-square) |
-| 🔴 **Hard** | **1** | 1.5% | ![#F85149](https://img.shields.io/badge/-Hard-F85149?style=flat-square) |
+| **Total Unique Solved** | **71** | 100% | ![#FF9F43](https://img.shields.io/badge/-All%20Problems-FF9F43?style=flat-square) |
+| 🟢 **Easy** | **36** | 50.7% | ![#3FB950](https://img.shields.io/badge/-Easy-3FB950?style=flat-square) |
+| 🟡 **Medium** | **33** | 46.5% | ![#D29922](https://img.shields.io/badge/-Medium-D29922?style=flat-square) |
+| 🔴 **Hard** | **2** | 2.8% | ![#F85149](https://img.shields.io/badge/-Hard-F85149?style=flat-square) |
 | 🏷️ **Topics Represented** | **16** | — | ![#FFC078](https://img.shields.io/badge/-16%20Categories-FFC078?style=flat-square) |
 
 > ℹ️ *Note: A problem may cross-apply to multiple algorithmic categories (e.g., both Arrays and Prefix Sum), but is counted exactly once in the overall unique total.*
@@ -98,12 +98,12 @@ Click any category below to navigate directly to its dedicated solutions table:
 
 | Topic | Category | Problems | Jump to Section |
 |---|---|:---:|---|
-| 📦 **Arrays** | Linear Data Structures | 37 | [View Arrays](#arrays) |
+| 📦 **Arrays** | Linear Data Structures | 41 | [View Arrays](#arrays) |
 | 🎯 **Two Pointers** | Algorithmic Techniques | 14 | [View Two Pointers](#two-pointers) |
 | ➕ **Prefix Sum** | Algorithmic Techniques | 10 | [View Prefix Sum](#prefix-sum) |
 | 🪟 **Sliding Window** | Algorithmic Techniques | 4 | [View Sliding Window](#sliding-window) |
 | 🔤 **Strings** | Linear Data Structures | 6 | [View Strings](#strings) |
-| 🔍 **Binary Search** | Searching & Sorting | 16 | [View Binary Search](#binary-search) |
+| 🔍 **Binary Search** | Searching & Sorting | 21 | [View Binary Search](#binary-search) |
 | 🔀 **Sorting** | Searching & Sorting | 8 | [View Sorting](#sorting) |
 | 🗄️ **Database** | SQL & Relational Queries | 12 | [View Database](#database) |
 | 🔢 **Math** | Mathematical Techniques | 13 | [View Math](#math) |
@@ -120,7 +120,7 @@ Click any category below to navigate directly to its dedicated solutions table:
 <a id="complete-problem-index"></a>
 ## 📋 Complete Problem Index
 
-A comprehensive catalog of all 66 solved problems, ordered by public LeetCode problem number:
+A comprehensive catalog of all 71 solved problems, ordered by public LeetCode problem number:
 
 | # | Problem | Difficulty | Topics | Solution |
 |:---:|---|:---:|---|:---:|
@@ -135,6 +135,7 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 50 | [Pow(x, n)](./50-powx-n/) | 🟡 Medium | Math, Recursion | [View Solution](./50-powx-n/powx-n.cpp) |
 | 61 | [Rotate List](./61-rotate-list/) | 🟡 Medium | Linked Lists, Two Pointers | [View Solution](./61-rotate-list/rotate-list.cpp) |
 | 69 | [Sqrt(x)](./69-sqrtx/) | 🟢 Easy | Binary Search, Math | [View Solution](./69-sqrtx/sqrtx.cpp) |
+| 74 | [Search a 2D Matrix](./74-search-a-2d-matrix/) | 🟡 Medium | Arrays, Binary Search | [View Solution](./74-search-a-2d-matrix/search-a-2d-matrix.cpp) |
 | 81 | [Search in Rotated Sorted Array II](./81-search-in-rotated-sorted-array-ii/) | 🟡 Medium | Arrays, Binary Search | [View Solution](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.cpp) |
 | 88 | [Merge Sorted Array](./88-merge-sorted-array/) | 🟢 Easy | Two Pointers, Arrays, Sorting | [View Solution](./88-merge-sorted-array/merge-sorted-array.cpp) |
 | 121 | [Best Time to Buy and Sell Stock](./121-best-time-to-buy-and-sell-stock/) | 🟢 Easy | Arrays, Dynamic Programming | [View Solution](./121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.cpp) |
@@ -150,7 +151,9 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 219 | [Contains Duplicate II](./219-contains-duplicate-ii/) | 🟢 Easy | Arrays, Hashing, Sliding Window | [View Solution](./219-contains-duplicate-ii/contains-duplicate-ii.cpp) |
 | 234 | [Palindrome Linked List](./234-palindrome-linked-list/) | 🟢 Easy | Linked Lists, Two Pointers, Stack and Queue, Recursion | [View Solution](./234-palindrome-linked-list/palindrome-linked-list.cpp) |
 | 237 | [Delete Node in a Linked List](./237-delete-node-in-a-linked-list/) | 🟡 Medium | Linked Lists | [View Solution](./237-delete-node-in-a-linked-list/delete-node-in-a-linked-list.cpp) |
+| 240 | [Search a 2D Matrix II](./240-search-a-2d-matrix-ii/) | 🟡 Medium | Arrays, Binary Search | [View Solution](./240-search-a-2d-matrix-ii/search-a-2d-matrix-ii.cpp) |
 | 258 | [Add Digits](./258-add-digits/) | 🟢 Easy | Math, Simulation | [View Solution](./258-add-digits/add-digits.cpp) |
+| 278 | [First Bad Version](./278-first-bad-version/) | 🟢 Easy | Binary Search | [View Solution](./278-first-bad-version/first-bad-version.cpp) |
 | 287 | [Find the Duplicate Number](./287-find-the-duplicate-number/) | 🟡 Medium | Arrays, Two Pointers, Binary Search | [View Solution](./287-find-the-duplicate-number/find-the-duplicate-number.cpp) |
 | 292 | [Nim Game](./292-nim-game/) | 🟢 Easy | Math, Game Theory | [View Solution](./292-nim-game/nim-game.cpp) |
 | 303 | [Range Sum Query - Immutable](./303-range-sum-query-immutable/) | 🟢 Easy | Prefix Sum, Arrays | [View Solution](./303-range-sum-query-immutable/range-sum-query-immutable.cpp) |
@@ -170,10 +173,12 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 627 | [Swap Sex of Employees](./627-swap-sex-of-employees/) | 🟢 Easy | Database | [View Solution](./627-swap-sex-of-employees/swap-sex-of-employees.sql) |
 | 633 | [Sum of Square Numbers](./633-sum-of-square-numbers/) | 🟡 Medium | Two Pointers, Binary Search, Math | [View Solution](./633-sum-of-square-numbers/sum-of-square-numbers.cpp) |
 | 704 | [Binary Search](./792-binary-search/) | 🟢 Easy | Arrays, Binary Search | [View Solution](./792-binary-search/binary-search.cpp) |
+| 875 | [Koko Eating Bananas](./907-koko-eating-bananas/) | 🟡 Medium | Arrays, Binary Search | [View Solution](./907-koko-eating-bananas/koko-eating-bananas.cpp) |
 | 921 | [Minimum Add to Make Parentheses Valid](./957-minimum-add-to-make-parentheses-valid/) | 🟡 Medium | Stack and Queue, Strings, Greedy Algorithms | [View Solution](./957-minimum-add-to-make-parentheses-valid/minimum-add-to-make-parentheses-valid.cpp) |
 | 974 | [Subarray Sums Divisible by K](./1016-subarray-sums-divisible-by-k/) | 🟡 Medium | Arrays, Prefix Sum, Hashing | [View Solution](./1016-subarray-sums-divisible-by-k/subarray-sums-divisible-by-k.cpp) |
 | 977 | [Squares of a Sorted Array](./1019-squares-of-a-sorted-array/) | 🟢 Easy | Arrays, Two Pointers, Sorting | [View Solution](./1019-squares-of-a-sorted-array/squares-of-a-sorted-array.cpp) |
 | 1019 | [Next Greater Node In Linked List](./1072-next-greater-node-in-linked-list/) | 🟡 Medium | Arrays, Linked Lists, Stack and Queue | [View Solution](./1072-next-greater-node-in-linked-list/next-greater-node-in-linked-list.cpp) |
+| 1095 | [Find in Mountain Array](./1185-find-in-mountain-array/) | 🔴 Hard | Arrays, Binary Search | [View Solution](./1185-find-in-mountain-array/find-in-mountain-array.cpp) |
 | 1109 | [Corporate Flight Bookings](./1206-corporate-flight-bookings/) | 🟡 Medium | Arrays, Prefix Sum | [View Solution](./1206-corporate-flight-bookings/corporate-flight-bookings.cpp) |
 | 1385 | [Find the Distance Value Between Two Arrays](./1486-find-the-distance-value-between-two-arrays/) | 🟢 Easy | Arrays, Two Pointers, Binary Search, Sorting | [View Solution](./1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) |
 | 1480 | [Running Sum of 1d Array](./1603-running-sum-of-1d-array/) | 🟢 Easy | Prefix Sum, Arrays | [View Solution](./1603-running-sum-of-1d-array/running-sum-of-1d-array.cpp) |
@@ -205,6 +210,7 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 33 | [Search in Rotated Sorted Array](./33-search-in-rotated-sorted-array/) | 🟡 Medium | [View Solution](./33-search-in-rotated-sorted-array/search-in-rotated-sorted-array.cpp) | [Solve ↗](https://leetcode.com/problems/search-in-rotated-sorted-array/) |
 | 34 | [Find First and Last Position of Element in Sorted Array](./34-find-first-and-last-position-of-element-in-sorted-array/) | 🟡 Medium | [View Solution](./34-find-first-and-last-position-of-element-in-sorted-array/find-first-and-last-position-of-element-in-sorted-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
 | 35 | [Search Insert Position](./35-search-insert-position/) | 🟢 Easy | [View Solution](./35-search-insert-position/search-insert-position.cpp) | [Solve ↗](https://leetcode.com/problems/search-insert-position/) |
+| 74 | [Search a 2D Matrix](./74-search-a-2d-matrix/) | 🟡 Medium | [View Solution](./74-search-a-2d-matrix/search-a-2d-matrix.cpp) | [Solve ↗](https://leetcode.com/problems/search-a-2d-matrix/) |
 | 81 | [Search in Rotated Sorted Array II](./81-search-in-rotated-sorted-array-ii/) | 🟡 Medium | [View Solution](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.cpp) | [Solve ↗](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) |
 | 88 | [Merge Sorted Array](./88-merge-sorted-array/) | 🟢 Easy | [View Solution](./88-merge-sorted-array/merge-sorted-array.cpp) | [Solve ↗](https://leetcode.com/problems/merge-sorted-array/) |
 | 121 | [Best Time to Buy and Sell Stock](./121-best-time-to-buy-and-sell-stock/) | 🟢 Easy | [View Solution](./121-best-time-to-buy-and-sell-stock/best-time-to-buy-and-sell-stock.cpp) | [Solve ↗](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) |
@@ -215,6 +221,7 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 189 | [Rotate Array](./189-rotate-array/) | 🟡 Medium | [View Solution](./189-rotate-array/rotate-array.cpp) | [Solve ↗](https://leetcode.com/problems/rotate-array/) |
 | 209 | [Minimum Size Subarray Sum](./209-minimum-size-subarray-sum/) | 🟡 Medium | [View Solution](./209-minimum-size-subarray-sum/minimum-size-subarray-sum.cpp) | [Solve ↗](https://leetcode.com/problems/minimum-size-subarray-sum/) |
 | 219 | [Contains Duplicate II](./219-contains-duplicate-ii/) | 🟢 Easy | [View Solution](./219-contains-duplicate-ii/contains-duplicate-ii.cpp) | [Solve ↗](https://leetcode.com/problems/contains-duplicate-ii/) |
+| 240 | [Search a 2D Matrix II](./240-search-a-2d-matrix-ii/) | 🟡 Medium | [View Solution](./240-search-a-2d-matrix-ii/search-a-2d-matrix-ii.cpp) | [Solve ↗](https://leetcode.com/problems/search-a-2d-matrix-ii/) |
 | 287 | [Find the Duplicate Number](./287-find-the-duplicate-number/) | 🟡 Medium | [View Solution](./287-find-the-duplicate-number/find-the-duplicate-number.cpp) | [Solve ↗](https://leetcode.com/problems/find-the-duplicate-number/) |
 | 303 | [Range Sum Query - Immutable](./303-range-sum-query-immutable/) | 🟢 Easy | [View Solution](./303-range-sum-query-immutable/range-sum-query-immutable.cpp) | [Solve ↗](https://leetcode.com/problems/range-sum-query-immutable/) |
 | 442 | [Find All Duplicates in an Array](./442-find-all-duplicates-in-an-array/) | 🟡 Medium | [View Solution](./442-find-all-duplicates-in-an-array/find-all-duplicates-in-an-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-all-duplicates-in-an-array/) |
@@ -222,9 +229,11 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 462 | [Minimum Moves to Equal Array Elements II](./462-minimum-moves-to-equal-array-elements-ii/) | 🟡 Medium | [View Solution](./462-minimum-moves-to-equal-array-elements-ii/minimum-moves-to-equal-array-elements-ii.cpp) | [Solve ↗](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) |
 | 560 | [Subarray Sum Equals K](./560-subarray-sum-equals-k/) | 🟡 Medium | [View Solution](./560-subarray-sum-equals-k/subarray-sum-equals-k.cpp) | [Solve ↗](https://leetcode.com/problems/subarray-sum-equals-k/) |
 | 704 | [Binary Search](./792-binary-search/) | 🟢 Easy | [View Solution](./792-binary-search/binary-search.cpp) | [Solve ↗](https://leetcode.com/problems/binary-search/) |
+| 875 | [Koko Eating Bananas](./907-koko-eating-bananas/) | 🟡 Medium | [View Solution](./907-koko-eating-bananas/koko-eating-bananas.cpp) | [Solve ↗](https://leetcode.com/problems/koko-eating-bananas/) |
 | 974 | [Subarray Sums Divisible by K](./1016-subarray-sums-divisible-by-k/) | 🟡 Medium | [View Solution](./1016-subarray-sums-divisible-by-k/subarray-sums-divisible-by-k.cpp) | [Solve ↗](https://leetcode.com/problems/subarray-sums-divisible-by-k/) |
 | 977 | [Squares of a Sorted Array](./1019-squares-of-a-sorted-array/) | 🟢 Easy | [View Solution](./1019-squares-of-a-sorted-array/squares-of-a-sorted-array.cpp) | [Solve ↗](https://leetcode.com/problems/squares-of-a-sorted-array/) |
 | 1019 | [Next Greater Node In Linked List](./1072-next-greater-node-in-linked-list/) | 🟡 Medium | [View Solution](./1072-next-greater-node-in-linked-list/next-greater-node-in-linked-list.cpp) | [Solve ↗](https://leetcode.com/problems/next-greater-node-in-linked-list/) |
+| 1095 | [Find in Mountain Array](./1185-find-in-mountain-array/) | 🔴 Hard | [View Solution](./1185-find-in-mountain-array/find-in-mountain-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-in-mountain-array/) |
 | 1109 | [Corporate Flight Bookings](./1206-corporate-flight-bookings/) | 🟡 Medium | [View Solution](./1206-corporate-flight-bookings/corporate-flight-bookings.cpp) | [Solve ↗](https://leetcode.com/problems/corporate-flight-bookings/) |
 | 1385 | [Find the Distance Value Between Two Arrays](./1486-find-the-distance-value-between-two-arrays/) | 🟢 Easy | [View Solution](./1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) | [Solve ↗](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) |
 | 1480 | [Running Sum of 1d Array](./1603-running-sum-of-1d-array/) | 🟢 Easy | [View Solution](./1603-running-sum-of-1d-array/running-sum-of-1d-array.cpp) | [Solve ↗](https://leetcode.com/problems/running-sum-of-1d-array/) |
@@ -300,16 +309,21 @@ A comprehensive catalog of all 66 solved problems, ordered by public LeetCode pr
 | 34 | [Find First and Last Position of Element in Sorted Array](./34-find-first-and-last-position-of-element-in-sorted-array/) | 🟡 Medium | [View Solution](./34-find-first-and-last-position-of-element-in-sorted-array/find-first-and-last-position-of-element-in-sorted-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) |
 | 35 | [Search Insert Position](./35-search-insert-position/) | 🟢 Easy | [View Solution](./35-search-insert-position/search-insert-position.cpp) | [Solve ↗](https://leetcode.com/problems/search-insert-position/) |
 | 69 | [Sqrt(x)](./69-sqrtx/) | 🟢 Easy | [View Solution](./69-sqrtx/sqrtx.cpp) | [Solve ↗](https://leetcode.com/problems/sqrtx/) |
+| 74 | [Search a 2D Matrix](./74-search-a-2d-matrix/) | 🟡 Medium | [View Solution](./74-search-a-2d-matrix/search-a-2d-matrix.cpp) | [Solve ↗](https://leetcode.com/problems/search-a-2d-matrix/) |
 | 81 | [Search in Rotated Sorted Array II](./81-search-in-rotated-sorted-array-ii/) | 🟡 Medium | [View Solution](./81-search-in-rotated-sorted-array-ii/search-in-rotated-sorted-array-ii.cpp) | [Solve ↗](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) |
 | 153 | [Find Minimum in Rotated Sorted Array](./153-find-minimum-in-rotated-sorted-array/) | 🟡 Medium | [View Solution](./153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) |
 | 154 | [Find Minimum in Rotated Sorted Array II](./154-find-minimum-in-rotated-sorted-array-ii/) | 🔴 Hard | [View Solution](./154-find-minimum-in-rotated-sorted-array-ii/find-minimum-in-rotated-sorted-array-ii.cpp) | [Solve ↗](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) |
 | 162 | [Find Peak Element](./162-find-peak-element/) | 🟡 Medium | [View Solution](./162-find-peak-element/find-peak-element.cpp) | [Solve ↗](https://leetcode.com/problems/find-peak-element/) |
 | 167 | [Two Sum II - Input Array Is Sorted](./167-two-sum-ii-input-array-is-sorted/) | 🟡 Medium | [View Solution](./167-two-sum-ii-input-array-is-sorted/two-sum-ii-input-array-is-sorted.cpp) | [Solve ↗](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) |
 | 209 | [Minimum Size Subarray Sum](./209-minimum-size-subarray-sum/) | 🟡 Medium | [View Solution](./209-minimum-size-subarray-sum/minimum-size-subarray-sum.cpp) | [Solve ↗](https://leetcode.com/problems/minimum-size-subarray-sum/) |
+| 240 | [Search a 2D Matrix II](./240-search-a-2d-matrix-ii/) | 🟡 Medium | [View Solution](./240-search-a-2d-matrix-ii/search-a-2d-matrix-ii.cpp) | [Solve ↗](https://leetcode.com/problems/search-a-2d-matrix-ii/) |
+| 278 | [First Bad Version](./278-first-bad-version/) | 🟢 Easy | [View Solution](./278-first-bad-version/first-bad-version.cpp) | [Solve ↗](https://leetcode.com/problems/first-bad-version/) |
 | 287 | [Find the Duplicate Number](./287-find-the-duplicate-number/) | 🟡 Medium | [View Solution](./287-find-the-duplicate-number/find-the-duplicate-number.cpp) | [Solve ↗](https://leetcode.com/problems/find-the-duplicate-number/) |
 | 374 | [Guess Number Higher or Lower](./374-guess-number-higher-or-lower/) | 🟢 Easy | [View Solution](./374-guess-number-higher-or-lower/guess-number-higher-or-lower.cpp) | [Solve ↗](https://leetcode.com/problems/guess-number-higher-or-lower/) |
 | 633 | [Sum of Square Numbers](./633-sum-of-square-numbers/) | 🟡 Medium | [View Solution](./633-sum-of-square-numbers/sum-of-square-numbers.cpp) | [Solve ↗](https://leetcode.com/problems/sum-of-square-numbers/) |
 | 704 | [Binary Search](./792-binary-search/) | 🟢 Easy | [View Solution](./792-binary-search/binary-search.cpp) | [Solve ↗](https://leetcode.com/problems/binary-search/) |
+| 875 | [Koko Eating Bananas](./907-koko-eating-bananas/) | 🟡 Medium | [View Solution](./907-koko-eating-bananas/koko-eating-bananas.cpp) | [Solve ↗](https://leetcode.com/problems/koko-eating-bananas/) |
+| 1095 | [Find in Mountain Array](./1185-find-in-mountain-array/) | 🔴 Hard | [View Solution](./1185-find-in-mountain-array/find-in-mountain-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-in-mountain-array/) |
 | 1385 | [Find the Distance Value Between Two Arrays](./1486-find-the-distance-value-between-two-arrays/) | 🟢 Easy | [View Solution](./1486-find-the-distance-value-between-two-arrays/find-the-distance-value-between-two-arrays.cpp) | [Solve ↗](https://leetcode.com/problems/find-the-distance-value-between-two-arrays/) |
 | 2089 | [Find Target Indices After Sorting Array](./2210-find-target-indices-after-sorting-array/) | 🟢 Easy | [View Solution](./2210-find-target-indices-after-sorting-array/find-target-indices-after-sorting-array.cpp) | [Solve ↗](https://leetcode.com/problems/find-target-indices-after-sorting-array/) |
 
@@ -439,11 +453,11 @@ LEETCODE-Questions/
 │   ├── corporate-flight-bookings.cpp
 │   ├── README.md
 │   └── Notes.md
-├── ... (66 problem directories)
+├── ... (71 problem directories)
 └── README.md                  # Central index & progress dashboard
 ```
 
-> 📌 *Note on LeetSync folder naming: LeetSync names folders using the pattern `<id>-<slug>`. For a few questions (e.g., #704, #921, #974, #977, #1019, #1109, #1385, #1480, #1588, #1667, #1744, #1749, #1757, #1873, #1877, #1991, #2089, #2409, #2848, #3736, #3963), LeetSync uses LeetCode's internal database `questionId` (e.g., `792` for #704, `1016` for #974, `1019` for #977, `1072` for #1019, `1206` for #1109, `1486` for #1385, `1811` for #1667, `1849` for #1749, `1908` for #1757, `1988` for #1877, `2024` for #1873, `2102` for #1991, `2496` for #2409, `4116` for #3736, `4342` for #3963). All links in this index point directly to the exact folders and solution files.*
+> 📌 *Note on LeetSync folder naming: LeetSync names folders using the pattern `<id>-<slug>`. For a few questions (e.g., #704, #875, #921, #974, #977, #1019, #1095, #1109, #1385, #1480, #1588, #1667, #1744, #1749, #1757, #1873, #1877, #1991, #2089, #2409, #2848, #3736, #3963), LeetSync uses LeetCode's internal database `questionId` (e.g., `792` for #704, `907` for #875, `1016` for #974, `1019` for #977, `1072` for #1019, `1185` for #1095, `1206` for #1109, `1486` for #1385, `1811` for #1667, `1849` for #1749, `1908` for #1757, `1988` for #1877, `2024` for #1873, `2102` for #1991, `2496` for #2409, `4116` for #3736, `4342` for #3963). All links in this index point directly to the exact folders and solution files.*
 
 ---
 
